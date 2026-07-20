@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+:root {
+  --ink: #0b3d2e;
+  --ink-soft: #1f5c45;
+  --paper: #f3f7f4;
+  --panel: #ffffff;
+  --accent: #e85d4c;
+  --good: #1f8a5b;
+  --warn: #c98a00;
+  --over: #c0392b;
+  --line: #d5e3db;
+  --muted: #5d7368;
+  font-family: "Source Sans 3", system-ui, sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(1200px 500px at 10% -10%, #d9f0e4 0%, transparent 55%),
+    radial-gradient(900px 400px at 100% 0%, #ffe8e2 0%, transparent 45%),
+    var(--paper);
+}
+
+h1,
+h2,
+h3,
+.brand {
+  font-family: "Fraunces", Georgia, serif;
+}
+
+#root {
+  min-height: 100vh;
+}
