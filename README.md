@@ -56,13 +56,14 @@ docker compose up -d
 cd backend && ./mvnw spring-boot:run -Dspring-boot.run.profiles=postgres
 ```
 
-## Screenshots
+## Find Screenshots
 
 Capture after first run and drop into `docs/screenshots/`:
 
 - `login.png` — auth screen with demo credentials hint  
 - `dashboard.png` — totals + pie chart + budget bars  
-- `transactions.png` — CRUD + filters on mobile/desktop  
+- `transactions.png` — CRUD + filters on mobile/desktop
+- `budget.png` — shows budget acc to category 
 
 > Placeholder note: run the app once, then add real screenshots before GitHub submission.
 
